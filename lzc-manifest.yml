@@ -8,8 +8,8 @@ application:
 services:
   taskpony:
     # digdilem/taskpony:0.2d
-    # upstream: digdilem/taskpony:v.0.6
-    image: registry.lazycat.cloud/czyt/digdilem/taskpony:b399442e78dd10d2
+    # upstream: digdilem/taskpony:v.0.8
+    image: registry.lazycat.cloud/czyt/digdilem/taskpony:7108ed7fc13fb0f7
     binds:
       - /lzcapp/var/db:/opt/taskpony/db
     cpu_shares: 512
